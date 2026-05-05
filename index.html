@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası · Privacy Policy — Harcama Takip</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,500;0,700;1,300&family=DM+Mono:wght@400;500&display=swap');
+
+    :root {
+      --green: #059669;
+      --green-light: #d1fae5;
+      --green-dark: #065f46;
+      --text: #111827;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #f9fafb;
+      --white: #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Header */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .app-name {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .app-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--green);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 900;
+      color: white;
+      font-family: 'DM Sans', sans-serif;
+      font-style: italic;
+    }
+
+    .app-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 6px;
+    }
+
+    .lang-btn {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .lang-btn.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: white;
+    }
+
+    /* Main */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .section { display: none; }
+    .section.active { display: block; }
+
+    /* Hero */
+    .hero {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--green-dark);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero .date {
+      font-family: 'DM Mono', monospace;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .hero .date span {
+      background: var(--green-light);
+      color: var(--green-dark);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    /* Content */
+    .content h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin: 36px 0 12px;
+      padding-left: 14px;
+      border-left: 3px solid var(--green);
+    }
+
+    .content p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .content ul {
+      list-style: none;
+      margin-bottom: 14px;
+    }
+
+    .content ul li {
+      font-size: 15px;
+      color: var(--text);
+      padding: 6px 0 6px 24px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .content ul li:last-child { border-bottom: none; }
+
+    .content ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .permission-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 12px;
+    }
+
+    .permission-card .perm-name {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--green-dark);
+      background: var(--green-light);
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .permission-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .contact-box {
+      background: var(--white);
+      border: 1.5px solid var(--green);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      margin: 0;
+    }
+
+    .contact-box a {
+      color: var(--green);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      font-family: 'DM Mono', monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="app-name">
+        <div class="app-icon">H</div>
+        <span class="app-title">Harcama Takip</span>
+      </div>
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('tr')">TR</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- TÜRKÇE -->
+    <div class="section active" id="section-tr">
+      <div class="hero">
+        <h1>Gizlilik Politikası</h1>
+        <p class="date">Son güncelleme: <span>Ocak 2025</span></p>
+      </div>
+
+      <div class="content">
+        <h2>Genel Bakış</h2>
+        <p>
+          Harcama Takip uygulaması, grup harcamalarını takip etmenizi kolaylaştırmak için tasarlanmıştır.
+          Bu gizlilik politikası, uygulamamızın hangi verilere eriştiğini, bu verileri nasıl kullandığını
+          ve koruduğunu açıklamaktadır.
+        </p>
+
+        <h2>Toplanan Veriler</h2>
+        <p>Uygulamamız aşağıdaki verileri toplamaktadır:</p>
+        <ul>
+          <li>E-posta adresi ve kullanıcı adı (hesap oluşturma için)</li>
+          <li>Grup adları, üye adları ve harcama bilgileri (uygulama işlevselliği için)</li>
+          <li>Yüklenen fotoğraflar ve PDF belgeler (isteğe bağlı, harcama belgesi olarak)</li>
+        </ul>
+
+        <h2>Uygulama İzinleri</h2>
+        <p>Uygulamamız aşağıdaki cihaz izinlerini kullanmaktadır:</p>
+
+        <div class="permission-card">
+          <div class="perm-name">CAMERA</div>
+          <p>Harcama belgesi fotoğrafı çekmek için kullanılır. Yalnızca kullanıcı açıkça fotoğraf çekmeyi seçtiğinde aktif olur. Kamera verisi üçüncü taraflarla paylaşılmaz.</p>
+        </div>
+
+        <div class="permission-card">
+          <div class="perm-name">READ_MEDIA_IMAGES / READ_EXTERNAL_STORAGE</div>
+          <p>Galerinizden harcama belgesi seçmek için kullanılır. Yalnızca kullanıcının seçtiği görsel işlenir.</p>
+        </div>
+
+        <div class="permission-card">
+          <div class="perm-name">INTERNET</div>
+          <p>Supabase bulut veritabanı ile iletişim kurmak ve verilerinizi senkronize etmek için gereklidir.</p>
+        </div>
+
+        <h2>Verilerin Kullanımı</h2>
+        <p>Toplanan veriler yalnızca şu amaçlarla kullanılır:</p>
+        <ul>
+          <li>Uygulamanın temel işlevlerini sağlamak</li>
+          <li>Grup üyeleri arasında harcama verilerini senkronize etmek</li>
+          <li>Hesap güvenliğini sağlamak</li>
+        </ul>
+        <p>
+          Verileriniz hiçbir koşulda üçüncü taraflarla satılmaz, kiralanmaz veya pazarlama amacıyla kullanılmaz.
+        </p>
+
+        <h2>Veri Güvenliği</h2>
+        <p>
+          Verileriniz, endüstri standardı güvenlik önlemleri kullanan Supabase altyapısında saklanmaktadır.
+          Tüm iletişim HTTPS üzerinden şifreli olarak gerçekleştirilir.
+        </p>
+
+        <h2>Veri Saklama ve Silme</h2>
+        <p>
+          Hesabınızı sildiğinizde, kişisel verileriniz sistemden kalıcı olarak silinir.
+          Veri silme talebinde bulunmak için aşağıdaki iletişim adresimize başvurabilirsiniz.
+        </p>
+
+        <h2>Çocukların Gizliliği</h2>
+        <p>
+          Uygulamamız 13 yaş altı çocuklara yönelik değildir ve bu yaş grubundan
+          bilerek veri toplamayız.
+        </p>
+
+        <h2>İletişim</h2>
+        <div class="contact-box">
+          <p>
+            Gizlilik politikamız hakkında sorularınız için:<br /><br />
+            <a href="mailto:privacy@harcamatakip.app">privacy@harcamatakip.app</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="section" id="section-en">
+      <div class="hero">
+        <h1>Privacy Policy</h1>
+        <p class="date">Last updated: <span>January 2025</span></p>
+      </div>
+
+      <div class="content">
+        <h2>Overview</h2>
+        <p>
+          Harcama Takip is designed to help you track group expenses easily.
+          This privacy policy explains what data our app accesses, how we use it, and how we protect it.
+        </p>
+
+        <h2>Data We Collect</h2>
+        <p>Our app collects the following data:</p>
+        <ul>
+          <li>Email address and username (for account creation)</li>
+          <li>Group names, member names, and expense records (for app functionality)</li>
+          <li>Uploaded photos and PDF documents (optional, as expense receipts)</li>
+        </ul>
+
+        <h2>App Permissions</h2>
+        <p>Our app uses the following device permissions:</p>
+
+        <div class="permission-card">
+          <div class="perm-name">CAMERA</div>
+          <p>Used to take photos of expense receipts. Only activated when the user explicitly chooses to take a photo. Camera data is never shared with third parties.</p>
+        </div>
+
+        <div class="permission-card">
+          <div class="perm-name">READ_MEDIA_IMAGES / READ_EXTERNAL_STORAGE</div>
+          <p>Used to select expense receipts from your gallery. Only the image selected by the user is processed.</p>
+        </div>
+
+        <div class="permission-card">
+          <div class="perm-name">INTERNET</div>
+          <p>Required to communicate with the Supabase cloud database and synchronize your data.</p>
+        </div>
+
+        <h2>How We Use Your Data</h2>
+        <p>Collected data is used solely for the following purposes:</p>
+        <ul>
+          <li>Providing core app functionality</li>
+          <li>Synchronizing expense data between group members</li>
+          <li>Ensuring account security</li>
+        </ul>
+        <p>
+          Your data is never sold, rented, or used for marketing purposes under any circumstances.
+        </p>
+
+        <h2>Data Security</h2>
+        <p>
+          Your data is stored on Supabase infrastructure using industry-standard security measures.
+          All communications are encrypted via HTTPS.
+        </p>
+
+        <h2>Data Retention and Deletion</h2>
+        <p>
+          When you delete your account, your personal data is permanently removed from our systems.
+          To request data deletion, please contact us at the address below.
+        </p>
+
+        <h2>Children's Privacy</h2>
+        <p>
+          Our app is not directed at children under 13 years of age, and we do not
+          knowingly collect data from this age group.
+        </p>
+
+        <h2>Contact</h2>
+        <div class="contact-box">
+          <p>
+            For questions about our privacy policy:<br /><br />
+            <a href="mailto:privacy@harcamatakip.app">privacy@harcamatakip.app</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2025 Harcama Takip · <span id="footer-text">Tüm hakları saklıdır</span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'))
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'))
+      document.getElementById('section-' + lang).classList.add('active')
+      event.target.classList.add('active')
+      document.documentElement.lang = lang
+      document.getElementById('footer-text').textContent =
+        lang === 'tr' ? 'Tüm hakları saklıdır' : 'All rights reserved'
+    }
+  </script>
+
+</body>
+</html>
